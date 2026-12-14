@@ -1,0 +1,55 @@
+
+---
+title: "Course Reflection"
+author: "Elena Crocker"
+date: "13 December 2026"
+output: html_document
+---
+
+## Week 1: Introduction to Machine Learning
+
+1. I learned the difference between supervised and unsupervised learning. Supervised learning uses labeled data, while unsupervised learning finds patterns in data without known outcomes.
+
+2. I learned the difference between regression and classification. Regression predicts numerical values, while classification predicts categories.
+
+## Week 2: Exploratory Data Analysis
+
+1. I learned how to use exploratory data analysis to identify patterns, trends, and outliers in a dataset before building a model.
+
+2. I learned how to use graphs and summary statistics in R to better understand data and communicate findings.
+
+## Week 3: Linear Regression
+
+1. I learned how to build a multiple linear regression model using several predictors to predict a numerical response.
+
+2. I learned how to interpret regression coefficients and p-values to determine whether predictors have a statistically significant relationship with the response.
+
+## Week 4: Logistic Regression
+
+1. I learned how logistic regression can be used to predict the probability of a categorical outcome.
+
+2. I learned the difference between precision and recall and how certain situations may require prioritizing one over the other.
+
+## Week 5: Tree-Based Models
+
+1. I learned how decision trees split data into smaller groups based on predictor variables to make predictions.
+
+2. I learned how random forests combine multiple decision trees to improve prediction accuracy and reduce overfitting.
+
+## Week 6: Generalized Linear Models
+
+1. I learned how to use a Poisson regression model with a log link function to model count data, such as the number of pedestrians.
+
+2. I learned how to exponentiate the coefficients of a Poisson regression model to determine how changes in predictors relate to the expected count.
+
+## Week 7: Cluster Analysis
+
+1. I learned how to use k-means clustering to separate observations into groups based on their similarities.
+
+2. I learned how to use the elbow method and silhouette method to determine an appropriate number of clusters.
+
+## Week 8: Git and GitHub
+
+1. I learned how to use Git commands such as git status, git add, and git commit to track and save changes to files.
+
+2. I learned how GitHub can be used to store projects online, share code, and collaborate with other people.
